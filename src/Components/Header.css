@@ -1,0 +1,18 @@
+.container {
+  display: flex;
+  justify-content: center;     /* center content horizontally */
+  align-items: center;         /* center content vertically */
+  
+  
+  height: 80px;
+  background-color: #f0f0f0;
+  padding: 0 2rem;
+}
+
+.Header {
+  font-size: 2rem;
+  margin: 0;
+  margin-left: 50px;
+  transform: translateX(-50%);
+}
+

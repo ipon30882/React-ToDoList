@@ -1,0 +1,18 @@
+.container {
+}
+
+select {
+  margin-left: 20px;
+}
+
+input {
+  margin-left: 20px;
+}
+
+.btnsave {
+  background: rgb(22, 221, 125);
+}
+
+.btnsave:disabled {
+  background: red;
+}
